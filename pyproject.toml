@@ -22,10 +22,12 @@ classifiers = [
 dependencies = []
 
 [project.optional-dependencies]
+# Exact versions, so that every set-up and the continuous integration check the
+# same way. Change them on purpose, all three together, and run the checks again.
 dev = [
-    "pytest>=8",
-    "ruff>=0.6",
-    "mypy>=1.11",
+    "pytest==9.1.1",
+    "ruff==0.16.10",
+    "mypy==2.4.0",
 ]
 
 [project.urls]
