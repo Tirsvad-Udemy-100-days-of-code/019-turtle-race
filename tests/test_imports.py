@@ -13,6 +13,8 @@ MODULES = [
     "turtle_race.protocols",
     "turtle_race.bet",
     "turtle_race.starting_line",
+    "turtle_race.race",
+    "turtle_race.result",
     "turtle_race.game",
     "turtle_race.__main__",
 ]

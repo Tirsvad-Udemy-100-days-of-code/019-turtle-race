@@ -11,7 +11,9 @@
 #  - protocols.py: the narrow views of the screen and the turtle that the game uses.
 #  - bet.py: asking the player for the bet and normalising the answer.
 #  - starting_line.py: the starting positions and the turtles on them.
-#  - game.py: setting up the race and starting the game.
+#  - race.py: the rules of the race (the random distance, the finish line).
+#  - result.py: the messages that tell the player how the race went.
+#  - game.py: setting up the race, running it and starting the game.
 #  - `__main__.py`: the entry point of `python -m turtle_race`.
 
 """Turtle race game from Udemy's 100 Days of Code (day 19)."""
