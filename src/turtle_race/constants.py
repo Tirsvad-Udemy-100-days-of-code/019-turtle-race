@@ -46,3 +46,9 @@ MIN_DISTANCE: Final[int] = 0
 
 ## @brief Longest distance a turtle moves in one round, in steps.
 MAX_DISTANCE: Final[int] = 10
+
+## @brief Title of the prompt that asks for the bet.
+BET_TITLE: Final[str] = "Make your bet"
+
+## @brief Text of the prompt that asks for the bet.
+BET_PROMPT: Final[str] = "Which turtle will win the race? Enter a color: "

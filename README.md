@@ -6,9 +6,9 @@ Code: The Complete Python Pro Bootcamp*, built with the standard library only
 (`turtle`, `random`) and kept readable so that other course participants can run
 it and compare solutions.
 
-> **Status:** under construction. The repository foundation is in place; the
-> game start arrives with milestone 2 and the race with milestone 3 (see
-> `docs/milestones/`).
+> **Status:** under construction. The game sets up the screen, asks for your bet
+> and lines up the six turtles (milestone 2); the race itself arrives with
+> milestone 3 (see `docs/milestones/`).
 
 ## Requirements
 
@@ -83,11 +83,10 @@ python -m turtle_race
 
 The game opens a 500 by 400 screen and asks for your bet: type the colour of the
 turtle you think wins (red, orange, yellow, green, blue or purple). The six
-turtles race, and the game tells you which colour won and whether your bet was
-right. Click the screen to close it.
+turtles then line up on the starting line. Click the screen to close it.
 
-This command is not available yet (milestone 2 adds the start, milestone 3 the
-race).
+Not built yet (milestone 3): the race itself, and the message that tells you which
+colour won and whether your bet was right.
 
 ## Run the tests
 
@@ -135,8 +134,13 @@ undocumented public item, makes the build fail.
 ├── docs/                      project documents (business case, plan, milestones, reviews)
 ├── src/turtle_race/           the game
 │   ├── __init__.py
-│   └── constants.py           every constant of the game
-├── tests/                     pytest tests
+│   ├── __main__.py            entry point of python -m turtle_race
+│   ├── bet.py                 asking for the bet and normalising the answer
+│   ├── constants.py           every constant of the game
+│   ├── game.py                setting up the race and starting the game
+│   ├── protocols.py           narrow views of the screen and the turtle
+│   └── starting_line.py       starting positions and the turtles on them
+├── tests/                     pytest tests (fakes of the screen and turtle included)
 ├── Doxyfile                   source documentation settings
 ├── pyproject.toml             project configuration, dependencies, tool settings
 └── README.md
