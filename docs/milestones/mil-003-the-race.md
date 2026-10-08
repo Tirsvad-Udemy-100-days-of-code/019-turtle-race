@@ -12,7 +12,7 @@
 | Date | Status | Author | Reviewer | Change | Commit |
 | --- | --- | --- | --- | --- | --- |
 | 2026-10-08 | Deprecated | Jens Tirsvad Nielsen | S01 | Initial version | [3509634] |
-| 2026-10-08 | Accepted | Jens Tirsvad Nielsen | S01 | Reworded for the review: "result" instead of "verdict" for the outcome of a race | pending |
+| 2026-10-08 | Accepted | Jens Tirsvad Nielsen | S01 | Reworded for the review: "result" instead of "verdict" for the outcome of a race | [230a224] |
 
 ---
 
@@ -82,3 +82,4 @@ The race in `src/turtle_race/` (`is_race_on`, the movement loop over `all_turtle
 [BC-001]: ../business-case.md
 [MIL-002]: ./mil-002-screen-bet-starting-line.md
 [3509634]: https://git.tirsystem.com/Tirsvad-Udemy-100-days-of-code/019-turtle-race/commit/3509634d5a507fdb494ab5b036df23011d0c73eb
+[230a224]: https://git.tirsystem.com/Tirsvad-Udemy-100-days-of-code/019-turtle-race/commit/230a2246ac937b3a74c3cdc03ba86220dcd25e65
