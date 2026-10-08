@@ -11,8 +11,8 @@
 ## Version History
 | Date | Status | Author | Reviewer | Change | Commit |
 | --- | --- | --- | --- | --- | --- |
-| 2026-10-08 | Deprecated | Jens Tirsvad Nielsen | S01 | Initial version | [3509634] |
-| 2026-10-08 | Accepted | Jens Tirsvad Nielsen | S01 | Refresh after delivery: Delivery table, risk outcomes, Open Issues brought up to date | [c7d80a5] |
+| 2026-10-08 | Deprecated | Jens Tirsvad Nielsen | S01 | Refresh after delivery: Delivery table, risk outcomes, Open Issues brought up to date | [c7d80a5] |
+| 2026-10-08 | Accepted | Jens Tirsvad Nielsen | S01 | Open Issues: the course starter item is closed (the zip is ignored, pull request 20) | pending |
 
 ---
 
@@ -131,6 +131,9 @@ Closed since the first version:
   review of each document.
 - **Stakeholder levels:** the Power and Interest levels of S02 and S03 were
   proposals in [SA-001] and were accepted with it in RC-002.
+- **Course starter:** `turtle-race-start.zip` is ignored by `.gitignore` (merged
+  in [pull-20]). The file stays in the project root and is not part of the
+  repository.
 
 Still open:
 
@@ -157,8 +160,6 @@ Still open:
   mirror exists or is wanted.
 - **Diagram check:** the Gantt chart above was not rendered because no PlantUML
   server is configured (`PLANTUML_URL`); render it before the review.
-- **Course starter:** `turtle-race-start.zip` lies untracked in the project root.
-  Delete it or add it to `.gitignore`; it is not meant for the repository.
 
 ---
 
@@ -173,8 +174,8 @@ Still open:
 [pull-16]: https://git.tirsystem.com/Tirsvad-Udemy-100-days-of-code/019-turtle-race/pulls/16
 [pull-17]: https://git.tirsystem.com/Tirsvad-Udemy-100-days-of-code/019-turtle-race/pulls/17
 [pull-18]: https://git.tirsystem.com/Tirsvad-Udemy-100-days-of-code/019-turtle-race/pulls/18
+[pull-20]: https://git.tirsystem.com/Tirsvad-Udemy-100-days-of-code/019-turtle-race/pulls/20
 [4815cff]: https://git.tirsystem.com/Tirsvad-Udemy-100-days-of-code/019-turtle-race/commit/4815cff26dec9dee1c5455427ef177c3e3ec2e59
 [4bcb549]: https://git.tirsystem.com/Tirsvad-Udemy-100-days-of-code/019-turtle-race/commit/4bcb549727b394ae22a3dd3b99de65cb2b5de705
 [f753430]: https://git.tirsystem.com/Tirsvad-Udemy-100-days-of-code/019-turtle-race/commit/f753430a7e470ffbe93734e06d689f67428420da
-[3509634]: https://git.tirsystem.com/Tirsvad-Udemy-100-days-of-code/019-turtle-race/commit/3509634d5a507fdb494ab5b036df23011d0c73eb
 [c7d80a5]: https://git.tirsystem.com/Tirsvad-Udemy-100-days-of-code/019-turtle-race/commit/c7d80a5d7ff8c94bf65aea16ef214dee760a6ee2
