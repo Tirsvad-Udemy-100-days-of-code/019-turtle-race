@@ -13,8 +13,10 @@ OUTPUT_DIRECTORY       = build
 HTML_OUTPUT            = doxygen
 
 # Python sources are documented with Doxygen commands in docstrings and in
-# "##" comments.
+# "##" comments. PYTHON_DOCSTRING = NO makes Doxygen read the commands (@brief,
+# @param, @return) in docstrings instead of showing the docstring as plain text.
 OPTIMIZE_OUTPUT_JAVA   = YES
+PYTHON_DOCSTRING       = NO
 EXTRACT_ALL            = NO
 EXTRACT_PRIVATE        = NO
 
@@ -31,5 +33,8 @@ QUIET                  = YES
 WARNINGS               = YES
 WARN_IF_UNDOCUMENTED   = YES
 WARN_IF_DOC_ERROR      = YES
-WARN_NO_PARAMDOC       = YES
+# Doxygen asks for an @return line even when a function returns None, so a
+# missing @param/@return is not a warning; an undocumented item and a wrong
+# @param name still are.
+WARN_NO_PARAMDOC       = NO
 WARN_AS_ERROR          = FAIL_ON_WARNINGS
