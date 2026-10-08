@@ -6,10 +6,6 @@ Code: The Complete Python Pro Bootcamp*, built with the standard library only
 (`turtle`, `random`) and kept readable so that other course participants can run
 it and compare solutions.
 
-> **Status:** under construction. The game sets up the screen, asks for your bet
-> and lines up the six turtles (milestone 2); the race itself arrives with
-> milestone 3 (see `docs/milestones/`).
-
 ## Requirements
 
 - Python 3.13 or newer, including `tkinter` (the `turtle` module needs it).
@@ -82,11 +78,19 @@ python -m turtle_race
 ```
 
 The game opens a 500 by 400 screen and asks for your bet: type the colour of the
-turtle you think wins (red, orange, yellow, green, blue or purple). The six
-turtles then line up on the starting line. Click the screen to close it.
+turtle you think wins (red, orange, yellow, green, blue or purple; blanks and
+letter case do not matter). The six turtles line up on the starting line and
+race. In every round each turtle moves a random distance of 0 to 10 steps, and the
+first turtle to pass the finish line (x = 230) wins. The terminal then tells you
+who won and whether your bet was right:
 
-Not built yet (milestone 3): the race itself, and the message that tells you which
-colour won and whether your bet was right.
+```text
+You've won! The orange turtle is the winner!
+You've lost! The orange turtle is the winner!
+```
+
+If you cancel the prompt, or type a colour that is not in the list, no race
+starts and the terminal tells you so. Click the screen to close it.
 
 ## Run the tests
 
@@ -137,14 +141,21 @@ undocumented public item, makes the build fail.
 │   ├── __main__.py            entry point of python -m turtle_race
 │   ├── bet.py                 asking for the bet and normalising the answer
 │   ├── constants.py           every constant of the game
-│   ├── game.py                setting up the race and starting the game
-│   ├── protocols.py           narrow views of the screen and the turtle
+│   ├── game.py                setting up the race, running it, starting the game
+│   ├── protocols.py           narrow views of the screen, the turtle and random
+│   ├── race.py                the rules: random distance, finish line, winner
+│   ├── result.py              the messages that tell how the race went
 │   └── starting_line.py       starting positions and the turtles on them
 ├── tests/                     pytest tests (fakes of the screen and turtle included)
 ├── Doxyfile                   source documentation settings
 ├── pyproject.toml             project configuration, dependencies, tool settings
 └── README.md
 ```
+
+The names of the lectures are kept where they exist: `screen`, `user_bet`,
+`all_turtles`, `new_turtle` and `is_race_on`, and the `y_positions` of the starting
+line are `starting_y_positions()`. The numbers of the lectures (500 by 400, -230,
+230, 0 to 10) are in `constants.py`.
 
 ## License
 

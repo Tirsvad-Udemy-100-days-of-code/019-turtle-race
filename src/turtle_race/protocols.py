@@ -52,6 +52,30 @@ class TurtleLike(Protocol):
         @param y The y coordinate.
         """
 
+    def forward(self, distance: float) -> None:
+        """@brief Move the turtle forward in the direction it faces.
+
+        @param distance The distance in steps.
+        """
+
+    def xcor(self) -> float:
+        """@brief Get the x coordinate of the turtle.
+
+        @return The x coordinate.
+        """
+
+
+class RandomLike(Protocol):
+    """@brief The part of `random` (the module or a `Random`) that the game uses."""
+
+    def randint(self, a: int, b: int) -> int:
+        """@brief Pick a random whole number.
+
+        @param a The smallest possible number.
+        @param b The largest possible number.
+        @return A number from a to b, both included.
+        """
+
 
 ## @brief Anything that makes a turtle when called with `shape=...`, such as
 #  the class `turtle.Turtle`.

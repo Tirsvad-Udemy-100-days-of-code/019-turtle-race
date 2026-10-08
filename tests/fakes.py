@@ -35,6 +35,7 @@ class FakeTurtle:
         self.pen_color: str | None = None
         self.is_pen_down = True
         self.position: tuple[float, float] = (0, 0)
+        self.moves: list[float] = []
 
     def color(self, color: str, /) -> None:
         self.pen_color = color
@@ -45,9 +46,31 @@ class FakeTurtle:
     def goto(self, x: float, y: float) -> None:
         self.position = (x, y)
 
+    def forward(self, distance: float) -> None:
+        self.moves.append(distance)
+        self.position = (self.position[0] + distance, self.position[1])
+
+    def xcor(self) -> float:
+        return self.position[0]
+
 
 def as_fake_turtles(turtles: Sequence[TurtleLike]) -> list[FakeTurtle]:
     """Return the turtles as FakeTurtle objects; fail if one is something else."""
     fakes = [turtle for turtle in turtles if isinstance(turtle, FakeTurtle)]
     assert len(fakes) == len(turtles)
     return fakes
+
+
+class ScriptedRandom:
+    """A random source that answers with the numbers of a script, in order."""
+
+    def __init__(self, values: Sequence[int]) -> None:
+        self._values = iter(values)
+        self.calls: list[tuple[int, int]] = []
+
+    def randint(self, a: int, b: int) -> int:
+        self.calls.append((a, b))
+        try:
+            return next(self._values)
+        except StopIteration as err:
+            raise AssertionError("the script of ScriptedRandom is used up") from err
