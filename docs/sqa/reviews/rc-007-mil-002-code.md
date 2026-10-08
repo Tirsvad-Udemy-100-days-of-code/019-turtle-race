@@ -9,7 +9,7 @@
 ## Version History
 | Date | Status | Author | Reviewer | Change | Commit |
 | --- | --- | --- | --- | --- | --- |
-| 2026-10-08 | Proposed | Jens Tirsvad Nielsen | S01 | Initial version | pending |
+| 2026-10-08 | Proposed | Jens Tirsvad Nielsen | S01 | Initial version | [817b627] |
 
 ---
 
@@ -64,3 +64,4 @@ Deviations and decisions, recorded because no Design Class Diagram exists to hol
 [MIL-002]: ../../milestones/mil-002-screen-bet-starting-line.md
 [QC-PY-001]: ../../../framework/qc/qc-programming-python.md
 [BC-001]: ../../business-case.md
+[817b627]: https://git.tirsystem.com/Tirsvad-Udemy-100-days-of-code/019-turtle-race/commit/817b62717e152c4f6e90b158f6876f661f22b7f4
