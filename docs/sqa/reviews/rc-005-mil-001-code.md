@@ -9,7 +9,7 @@
 ## Version History
 | Date | Status | Author | Reviewer | Change | Commit |
 | --- | --- | --- | --- | --- | --- |
-| 2026-10-08 | Proposed | Jens Tirsvad Nielsen | S01 | Initial version | pending |
+| 2026-10-08 | Proposed | Jens Tirsvad Nielsen | S01 | Initial version | [397dec9] |
 
 ---
 
@@ -62,3 +62,4 @@ Deviations from the accepted milestone text, recorded here because no Design Cla
 [MIL-001]: ../../milestones/mil-001-project-foundation.md
 [QC-PY-001]: ../../../framework/qc/qc-programming-python.md
 [BC-001]: ../../business-case.md
+[397dec9]: https://git.tirsystem.com/Tirsvad-Udemy-100-days-of-code/019-turtle-race/commit/397dec98ffd3bd834417e22cecdf5f380183143a

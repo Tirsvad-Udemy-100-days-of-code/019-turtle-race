@@ -11,7 +11,7 @@
 ## Version History
 | Date | Status | Author | Reviewer | Change | Commit |
 | --- | --- | --- | --- | --- | --- |
-| 2026-10-08 | Proposed | Jens Tirsvad Nielsen | S01 | Initial version | pending |
+| 2026-10-08 | Proposed | Jens Tirsvad Nielsen | S01 | Initial version | [3509634] |
 
 ---
 
@@ -80,3 +80,4 @@ The race in `src/turtle_race/` (`is_race_on`, the movement loop over `all_turtle
 
 [BC-001]: ../business-case.md
 [MIL-002]: ./mil-002-screen-bet-starting-line.md
+[3509634]: https://git.tirsystem.com/Tirsvad-Udemy-100-days-of-code/019-turtle-race/commit/3509634d5a507fdb494ab5b036df23011d0c73eb
