@@ -11,7 +11,8 @@
 ## Version History
 | Date | Status | Author | Reviewer | Change | Commit |
 | --- | --- | --- | --- | --- | --- |
-| 2026-10-08 | Proposed | Jens Tirsvad Nielsen | S01 | Initial version | [3509634] |
+| 2026-10-08 | Deprecated | Jens Tirsvad Nielsen | S01 | Initial version | [3509634] |
+| 2026-10-08 | Accepted | Jens Tirsvad Nielsen | S01 | Reworded for the review: "result" instead of "verdict" for the outcome of a race | pending |
 
 ---
 
@@ -31,8 +32,8 @@ The race in `src/turtle_race/` (`is_race_on`, the movement loop over `all_turtle
 | 2 | Each turtle moves a random distance every round | Every move is `random.randint(0, 10)` steps; a test with a seeded generator shows all distances in 0 to 10 | A distance outside 0 to 10, or all turtles move the same distance |
 | 3 | The race ends at the finish line | The first turtle whose x is greater than 230 ends the race in the same round and no turtle moves after it | The race continues, or two turtles are named winner |
 | 4 | The winner is announced | The colour of the winning turtle is in the message | No winner colour |
-| 5 | The bet is compared with the winner | The message says the player won when the colour equals the bet, and lost otherwise | Wrong verdict in either case |
-| 6 | The game rules are tested without a window | Tests with fake turtles cover moves, finish detection, winner and verdict; `pytest` exits 0 and no test opens a window | A test opens a window, or a rule is untested |
+| 5 | The bet is compared with the winner | The message says the player won when the colour equals the bet, and lost otherwise | Wrong result in either case |
+| 6 | The game rules are tested without a window | Tests with fake turtles cover moves, finish detection, winner and result; `pytest` exits 0 and no test opens a window | A test opens a window, or a rule is untested |
 | 7 | S01 has played the game | One manual run against the lecture's video: bet, race, message | The game differs from the lecture |
 | 8 | The README is finished | Run, Run the tests and Project layout describe the real commands and files; the instructions work on Windows PowerShell (S01) and the continuous integration (CI) run is green for Linux | A command in the README fails |
 | 9 | The source is documented | Every public item has a Doxygen comment and `doxygen Doxyfile` ends with 0 warnings | Missing comment, or any warning |
@@ -73,7 +74,7 @@ The race in `src/turtle_race/` (`is_race_on`, the movement loop over `all_turtle
 | 1 | Add the race state and the start rule | Add `is_race_on`, False at the start and set to True only when the player has made a valid bet, as in the lecture (`if user_bet:`). Without a bet the window stays open until a click and nobody moves. Tested with a fake screen. | No | |
 | 2 | Move the turtles at random | In the race loop, move every turtle in `all_turtles` by `random.randint(0, 10)` steps with `forward`. Put the distance in a small function that takes the random generator, so a test can seed it. | No | |
 | 3 | Detect the finish and the winner | After each move, check whether the turtle's `xcor()` is greater than 230 (the lecture allows for the turtle's size). The first turtle that passes ends the race at once, so only one turtle can win; its colour is the winner. Tested with fake turtles. | No | |
-| 4 | Announce the result | Add a pure function that builds the message from `user_bet` and the winning colour ("You've won! ..." or "You've lost! ...") and print it from `main()`. Tested for both verdicts. | No | |
+| 4 | Announce the result | Add a pure function that builds the message from `user_bet` and the winning colour ("You've won! ..." or "You've lost! ...") and print it from `main()`. Tested for both results. | No | |
 | 5 | Finish the README and the source documentation | Complete the README Run, Run the tests and Project layout sections for the finished game, check that `doxygen Doxyfile` ends with 0 warnings, and check the repository description and topics on the git host. Serves S02 and S03. | No | |
 
 ---
