@@ -12,7 +12,7 @@
 | Date | Status | Author | Reviewer | Change | Commit |
 | --- | --- | --- | --- | --- | --- |
 | 2026-10-08 | Deprecated | Jens Tirsvad Nielsen | S01 | Initial version | [3509634] |
-| 2026-10-08 | Accepted | Jens Tirsvad Nielsen | S01 | Refresh after delivery: Delivery table, risk outcomes, Open Issues brought up to date | pending |
+| 2026-10-08 | Accepted | Jens Tirsvad Nielsen | S01 | Refresh after delivery: Delivery table, risk outcomes, Open Issues brought up to date | [c7d80a5] |
 
 ---
 
@@ -177,3 +177,4 @@ Still open:
 [4bcb549]: https://git.tirsystem.com/Tirsvad-Udemy-100-days-of-code/019-turtle-race/commit/4bcb549727b394ae22a3dd3b99de65cb2b5de705
 [f753430]: https://git.tirsystem.com/Tirsvad-Udemy-100-days-of-code/019-turtle-race/commit/f753430a7e470ffbe93734e06d689f67428420da
 [3509634]: https://git.tirsystem.com/Tirsvad-Udemy-100-days-of-code/019-turtle-race/commit/3509634d5a507fdb494ab5b036df23011d0c73eb
+[c7d80a5]: https://git.tirsystem.com/Tirsvad-Udemy-100-days-of-code/019-turtle-race/commit/c7d80a5d7ff8c94bf65aea16ef214dee760a6ee2
