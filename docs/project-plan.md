@@ -11,8 +11,8 @@
 ## Version History
 | Date | Status | Author | Reviewer | Change | Commit |
 | --- | --- | --- | --- | --- | --- |
-| 2026-10-08 | Deprecated | Jens Tirsvad Nielsen | S01 | Refresh after delivery: Delivery table, risk outcomes, Open Issues brought up to date | [c7d80a5] |
-| 2026-10-08 | Accepted | Jens Tirsvad Nielsen | S01 | Open Issues: the course starter item is closed (the zip is ignored, pull request 20) | [d7e8aef] |
+| 2026-10-08 | Deprecated | Jens Tirsvad Nielsen | S01 | Open Issues: the course starter item is closed (the zip is ignored, pull request 20) | [d7e8aef] |
+| 2026-10-08 | Accepted | Jens Tirsvad Nielsen | S01 | Open Issues: the dev tools are pinned (pull request 21, RC-010); the indirect dependencies and setuptools stay an open decision | [bb1272a] |
 
 ---
 
@@ -107,7 +107,7 @@ before the end date of 2026-10-15 moves. No `No-Go` occurred (see Delivery).
 | Risk | Impact | Mitigation | Outcome |
 | --- | --- | --- | --- |
 | The planning documents take longer to review than the game takes to write | The first gateway slips | Review [BC-001], [SA-001] and this plan together in one sitting; keep the milestones small | Did not happen: the baseline was reviewed on 2026-10-08 (RC-001 to RC-004) and the first gateway was delivered before its decision date |
-| Author and reviewer are the same person (S01) | A review can miss a defect | Use the QC checklists and the pull request as the second look; recorded in [BC-001] | Still true: no independent reviewer was added. Every review record (RC-001 to RC-009) states it |
+| Author and reviewer are the same person (S01) | A review can miss a defect | Use the QC checklists and the pull request as the second look; recorded in [BC-001] | Still true: no independent reviewer was added. Every review record (RC-001 to RC-010) states it |
 | The git host has no Actions runner | The CI workflow is never executed | Run the same commands locally before each pull request; decide later whether a runner is needed | Did not happen: the host has runners and `ci.yml` succeeded on all six runs |
 | Lecture details are only available as the summaries in the request | The game differs from the video | S01 compares the finished game with the video at the [MIL-003] Go/No-Go | Open: the comparison has not been reported (see Open Issues) |
 
@@ -134,18 +134,23 @@ Closed since the first version:
 - **Course starter:** `turtle-race-start.zip` is ignored by `.gitignore` (merged
   in [pull-20]). The file stays in the project root and is not part of the
   repository.
+- **Dev tools pinned:** the `dev` extra names `pytest==9.1.1`, `ruff==0.16.10` and
+  `mypy==2.4.0` (merged in [pull-21]). The delta review RC-010 closes criterion 13
+  of the code reviews RC-005, RC-007 and RC-009.
 
 Still open:
 
 - **S01's run of the game (MIL-003 row 7):** play `python -m turtle_race` once
   against the lecture video and report whether it matches (action item of RC-008
   and RC-009, due 2026-10-13).
-- **Dev tools not pinned:** criterion 13 of the code reviews RC-005, RC-007 and
-  RC-009 fails (minimum versions only, no exact pins, no lock file). Pin them
-  exactly, or accept minimum versions (due 2026-10-15).
+- **Indirect dependencies and the build requirement:** only the three dev tools
+  are pinned. Their own dependencies (pluggy, packaging, pygments, ...) have no
+  constraints file, and the build requirement `setuptools>=77` is a minimum. The
+  criterion does not require more; decide whether to pin them (action item of
+  RC-010, due 2026-10-15).
 - **Governance and traceability matrix:** `GOV` and `TM` do not exist yet. The
   review process asks for both (sign-off route and the "Last Reviewed" column), so
-  no `TM` row was added for any of RC-001 to RC-009. Decide whether to create them
+  no `TM` row was added for any of RC-001 to RC-010. Decide whether to create them
   (due 2026-10-13, action item of RC-008).
 - **No user story or use case:** the tasks were written and delivered as build
   steps, so they are plain technical tasks. The player's goal (bet on a colour and
@@ -175,8 +180,9 @@ Still open:
 [pull-17]: https://git.tirsystem.com/Tirsvad-Udemy-100-days-of-code/019-turtle-race/pulls/17
 [pull-18]: https://git.tirsystem.com/Tirsvad-Udemy-100-days-of-code/019-turtle-race/pulls/18
 [pull-20]: https://git.tirsystem.com/Tirsvad-Udemy-100-days-of-code/019-turtle-race/pulls/20
+[pull-21]: https://git.tirsystem.com/Tirsvad-Udemy-100-days-of-code/019-turtle-race/pulls/21
 [4815cff]: https://git.tirsystem.com/Tirsvad-Udemy-100-days-of-code/019-turtle-race/commit/4815cff26dec9dee1c5455427ef177c3e3ec2e59
 [4bcb549]: https://git.tirsystem.com/Tirsvad-Udemy-100-days-of-code/019-turtle-race/commit/4bcb549727b394ae22a3dd3b99de65cb2b5de705
 [f753430]: https://git.tirsystem.com/Tirsvad-Udemy-100-days-of-code/019-turtle-race/commit/f753430a7e470ffbe93734e06d689f67428420da
-[c7d80a5]: https://git.tirsystem.com/Tirsvad-Udemy-100-days-of-code/019-turtle-race/commit/c7d80a5d7ff8c94bf65aea16ef214dee760a6ee2
 [d7e8aef]: https://git.tirsystem.com/Tirsvad-Udemy-100-days-of-code/019-turtle-race/commit/d7e8aef7cbbcfd197574c285c10cc5f8ed511510
+[bb1272a]: https://git.tirsystem.com/Tirsvad-Udemy-100-days-of-code/019-turtle-race/commit/bb1272ab4654cbbd7c3b04f94367123af701e983
