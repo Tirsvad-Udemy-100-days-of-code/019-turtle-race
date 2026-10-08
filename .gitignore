@@ -32,3 +32,6 @@ htmlcov/
 *.swp
 .DS_Store
 Thumbs.db
+
+# Course starter file: input for the assignment, not part of the repository
+/turtle-race-start.zip
