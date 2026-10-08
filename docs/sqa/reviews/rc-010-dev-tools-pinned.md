@@ -9,7 +9,7 @@
 ## Version History
 | Date | Status | Author | Reviewer | Change | Commit |
 | --- | --- | --- | --- | --- | --- |
-| 2026-10-08 | Proposed | Jens Tirsvad Nielsen | S01 | Initial version | pending |
+| 2026-10-08 | Proposed | Jens Tirsvad Nielsen | S01 | Initial version | [b26b54a] |
 
 ---
 
@@ -47,3 +47,4 @@ This record closes the open action items about criterion 13 in RC-005, RC-007 an
 [MIL-001]: ../../milestones/mil-001-project-foundation.md
 [MIL-003]: ../../milestones/mil-003-the-race.md
 [BC-001]: ../../business-case.md
+[b26b54a]: https://git.tirsystem.com/Tirsvad-Udemy-100-days-of-code/019-turtle-race/commit/b26b54a63724a5b5089b5f36425041f9f9b8bfa2
