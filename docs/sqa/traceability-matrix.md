@@ -9,7 +9,7 @@
 ## Version History
 | Date | Status | Author | Reviewer | Change | Commit |
 | --- | --- | --- | --- | --- | --- |
-| 2026-11-15 | Accepted | Jens Tirsvad Nielsen | AI as stand-in for S01 | Initial version; created with the review records of the baseline (autonomous, not independent) | pending |
+| 2026-11-15 | Accepted | Jens Tirsvad Nielsen | AI as stand-in for S01 | Initial version; created with the review records of the baseline (autonomous, not independent) | [acd540c] |
 
 ---
 
@@ -89,3 +89,4 @@ Tracks backward and forward links between the artifact instances of Turtle Race 
 [RC-017]: ./reviews/rc-017-milestone-003-baseline.md
 [RC-018]: ./reviews/rc-018-milestone-004.md
 [RC-019]: ./reviews/rc-019-wiki.md
+[acd540c]: https://git.tirsystem.com/Tirsvad-Udemy-100-days-of-code/019-turtle-race/commit/acd540c3835d7814ecebb92fe0b36f4598c630ad

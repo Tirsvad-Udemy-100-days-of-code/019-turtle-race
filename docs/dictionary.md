@@ -12,7 +12,7 @@
 | Date | Status | Author | Reviewer | Change | Commit |
 | --- | --- | --- | --- | --- | --- |
 | 2026-10-08 | Deprecated | Jens Tirsvad Nielsen | S01 | Initial version | [3509634] |
-| 2026-11-15 | Accepted | Jens Tirsvad Nielsen | AI as stand-in for S01 | Set the domain to education and the rows in ascending order of the PO term (QC-DICT-001 criteria 7 and 8); the terms and definitions are unchanged; reviewed in autonomous mode, not independent | pending |
+| 2026-11-15 | Accepted | Jens Tirsvad Nielsen | AI as stand-in for S01 | Set the domain to education and the rows in ascending order of the PO term (QC-DICT-001 criteria 7 and 8); the terms and definitions are unchanged; reviewed in autonomous mode, not independent | [acd540c] |
 
 ---
 
@@ -59,3 +59,4 @@ can find the lecture's names in the code.
 [BC-001]: ./business-case.md
 [SA-001]: ./stakeholder-analysis.md
 [3509634]: https://git.tirsystem.com/Tirsvad-Udemy-100-days-of-code/019-turtle-race/commit/3509634d5a507fdb494ab5b036df23011d0c73eb
+[acd540c]: https://git.tirsystem.com/Tirsvad-Udemy-100-days-of-code/019-turtle-race/commit/acd540c3835d7814ecebb92fe0b36f4598c630ad

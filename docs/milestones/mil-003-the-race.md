@@ -13,7 +13,7 @@
 | --- | --- | --- | --- | --- | --- |
 | 2026-10-08 | Deprecated | Jens Tirsvad Nielsen | S01 | Initial version | [3509634] |
 | 2026-10-08 | Deprecated | Jens Tirsvad Nielsen | S01 | Reworded for the review: "result" instead of "verdict" for the outcome of a race | [230a224] |
-| 2026-11-15 | Accepted | Jens Tirsvad Nielsen | AI as stand-in for S01 | Set the domain to education (metadata only; content unchanged); reviewed in autonomous mode, not independent | pending |
+| 2026-11-15 | Accepted | Jens Tirsvad Nielsen | AI as stand-in for S01 | Set the domain to education (metadata only; content unchanged); reviewed in autonomous mode, not independent | [acd540c] |
 
 ---
 
@@ -84,3 +84,4 @@ The race in `src/turtle_race/` (`is_race_on`, the movement loop over `all_turtle
 [MIL-002]: ./mil-002-screen-bet-starting-line.md
 [3509634]: https://git.tirsystem.com/Tirsvad-Udemy-100-days-of-code/019-turtle-race/commit/3509634d5a507fdb494ab5b036df23011d0c73eb
 [230a224]: https://git.tirsystem.com/Tirsvad-Udemy-100-days-of-code/019-turtle-race/commit/230a2246ac937b3a74c3cdc03ba86220dcd25e65
+[acd540c]: https://git.tirsystem.com/Tirsvad-Udemy-100-days-of-code/019-turtle-race/commit/acd540c3835d7814ecebb92fe0b36f4598c630ad

@@ -13,7 +13,7 @@
 | --- | --- | --- | --- | --- | --- |
 | 2026-10-08 | Deprecated | Jens Tirsvad Nielsen | S01 | Initial version | [3509634] |
 | 2026-10-08 | Deprecated | Jens Tirsvad Nielsen | S01 | Reworded for the review: `game.py` layout, "prompt" for "dialog", new Go/No-Go row 7 (importing opens no window) | [15a8fcf] |
-| 2026-11-15 | Accepted | Jens Tirsvad Nielsen | AI as stand-in for S01 | Set the domain to education (metadata only; content unchanged); reviewed in autonomous mode, not independent | pending |
+| 2026-11-15 | Accepted | Jens Tirsvad Nielsen | AI as stand-in for S01 | Set the domain to education (metadata only; content unchanged); reviewed in autonomous mode, not independent | [acd540c] |
 
 ---
 
@@ -79,3 +79,4 @@ The game start in `src/turtle_race/` (`python -m turtle_race` opens the window, 
 [MIL-001]: ./mil-001-project-foundation.md
 [3509634]: https://git.tirsystem.com/Tirsvad-Udemy-100-days-of-code/019-turtle-race/commit/3509634d5a507fdb494ab5b036df23011d0c73eb
 [15a8fcf]: https://git.tirsystem.com/Tirsvad-Udemy-100-days-of-code/019-turtle-race/commit/15a8fcf906bc9dcfb8a157b38a557f945d36e772
+[acd540c]: https://git.tirsystem.com/Tirsvad-Udemy-100-days-of-code/019-turtle-race/commit/acd540c3835d7814ecebb92fe0b36f4598c630ad

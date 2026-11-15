@@ -13,7 +13,7 @@
 | --- | --- | --- | --- | --- | --- |
 | 2026-10-08 | Deprecated | Jens Tirsvad Nielsen | S01 | Open Issues: the course starter item is closed (the zip is ignored, pull request 20) | [d7e8aef] |
 | 2026-10-08 | Deprecated | Jens Tirsvad Nielsen | S01 | Open Issues: the dev tools are pinned (pull request 21, RC-010); the indirect dependencies and setuptools stay an open decision | [bb1272a] |
-| 2026-11-15 | Accepted | Jens Tirsvad Nielsen | AI as stand-in for S01 | Added the baseline milestone MIL-004, its scope coverage, dependency, risk and Gantt entries; updated the open issues about the README template, the traceability matrix and the diagram check; set the domain to education; reviewed in autonomous mode, not independent | pending |
+| 2026-11-15 | Accepted | Jens Tirsvad Nielsen | AI as stand-in for S01 | Added the baseline milestone MIL-004, its scope coverage, dependency, risk and Gantt entries; updated the open issues about the README template, the traceability matrix and the diagram check; set the domain to education; reviewed in autonomous mode, not independent | [acd540c] |
 
 ---
 
@@ -195,3 +195,4 @@ Still open:
 [bb1272a]: https://git.tirsystem.com/Tirsvad-Udemy-100-days-of-code/019-turtle-race/commit/bb1272ab4654cbbd7c3b04f94367123af701e983
 [MIL-004]: ./milestones/mil-004-framework-baseline.md
 [milestone-526]: https://git.tirsystem.com/Tirsvad-Udemy-100-days-of-code/019-turtle-race/milestone/526
+[acd540c]: https://git.tirsystem.com/Tirsvad-Udemy-100-days-of-code/019-turtle-race/commit/acd540c3835d7814ecebb92fe0b36f4598c630ad
