@@ -43,7 +43,7 @@ This record closes the open action items about criterion 13 in RC-005, RC-007 an
 ---
 
 [RC-009]: ./rc-009-mil-003-code.md
-[QC-PY-001]: ../../../framework/qc/qc-programming-python.md
+[QC-PY-001]: ../../../framework/qc/code/qc-programming-python.md
 [MIL-001]: ../../milestones/mil-001-project-foundation.md
 [MIL-003]: ../../milestones/mil-003-the-race.md
 [BC-001]: ../../business-case.md

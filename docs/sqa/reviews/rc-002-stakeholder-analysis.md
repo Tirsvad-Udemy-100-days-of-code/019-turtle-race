@@ -62,8 +62,8 @@ Go — all Mandatory criteria pass. S01's verdict `Go` was given in chat on 2026
 ---
 
 [SA-001]: ../../stakeholder-analysis.md
-[QC-SA-001]: ../../../framework/qc/qc-stakeholder-analysis.md
-[QC-LANG-001]: ../../../framework/qc/qc-language-domain.md
+[QC-SA-001]: ../../../framework/qc/artifacts/qc-stakeholder-analysis.md
+[QC-LANG-001]: ../../../framework/qc/artifacts/qc-language-domain.md
 [BC-001]: ../../business-case.md
 [PP-001]: ../../project-plan.md
 [3509634]: https://git.tirsystem.com/Tirsvad-Udemy-100-days-of-code/019-turtle-race/commit/3509634d5a507fdb494ab5b036df23011d0c73eb

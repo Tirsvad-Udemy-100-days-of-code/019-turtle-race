@@ -35,3 +35,6 @@ Thumbs.db
 
 # Course starter file: input for the assignment, not part of the repository
 /turtle-race-start.zip
+
+# AI prompts of the sessions: not part of the repository
+/docs/ai-prompts/
