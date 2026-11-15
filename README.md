@@ -1,20 +1,64 @@
 # Turtle Race
 
 A turtle race game in Python: bet on the colour of one of six turtles and watch
-them race across the screen. It is the day-19 assignment of Udemy's *100 Days of
+them race across the screen.
+
+## 📚 Table of Contents
+
+- [Overview](#-overview)
+- [Requirements](#-requirements)
+- [Setup](#-setup)
+- [Run](#-run)
+- [Tests](#-tests)
+- [License](#-license)
+- [Links](#-links)
+- [Appendix: Project documents](#-appendix-project-documents)
+
+## 🧭 Overview
+
+This game is the day-19 assignment of Udemy's *100 Days of
 Code: The Complete Python Pro Bootcamp*, built with the standard library only
 (`turtle`, `random`) and kept readable so that other course participants can run
 it and compare solutions.
 
-## Requirements
+### Project layout
+
+```text
+.
+├── .editorconfig              editor settings of the framework baseline
+├── .env.example               placeholders for the tokens of the framework scripts
+├── .github/workflows/ci.yml   continuous integration
+├── docs/                      project documents (business case, plan, milestones, reviews, wiki)
+├── src/turtle_race/           the game
+│   ├── __init__.py
+│   ├── __main__.py            entry point of python -m turtle_race
+│   ├── bet.py                 asking for the bet and normalising the answer
+│   ├── constants.py           every constant of the game
+│   ├── game.py                setting up the race, running it, starting the game
+│   ├── protocols.py           narrow views of the screen, the turtle and random
+│   ├── race.py                the rules: random distance, finish line, winner
+│   ├── result.py              the messages that tell how the race went
+│   └── starting_line.py       starting positions and the turtles on them
+├── tests/                     pytest tests (fakes of the screen and turtle included)
+├── Doxyfile                   source documentation settings
+├── pyproject.toml             project configuration, dependencies, tool settings
+└── README.md
+```
+
+The names of the lectures are kept where they exist: `screen`, `user_bet`,
+`all_turtles`, `new_turtle` and `is_race_on`, and the `y_positions` of the starting
+line are `starting_y_positions()`. The numbers of the lectures (500 by 400, -230,
+230, 0 to 10) are in `constants.py`.
+
+## 📋 Requirements
 
 - Python 3.13 or newer, including `tkinter` (the `turtle` module needs it).
 - Git, to clone the repository.
 - No runtime dependencies. The development tools (pytest, ruff, mypy) are
-  installed with the `dev` extra, see [Set up](#set-up).
+  installed with the `dev` extra, see [Setup](#-setup).
 - Optional: [Doxygen](https://www.doxygen.nl/) to build the source documentation.
 
-## Set up
+## 🛠️ Setup
 
 Create a local virtual environment named `.venv` in the project folder, upgrade
 `pip` inside it, and install the project in editable mode with the development
@@ -69,7 +113,7 @@ python -m pip install --upgrade pip
 python -m pip install -e ".[dev]"
 ```
 
-## Run
+## ▶️ Run
 
 With the virtual environment active:
 
@@ -92,7 +136,21 @@ You've lost! The orange turtle is the winner!
 If you cancel the prompt, or type a colour that is not in the list, no race
 starts and the terminal tells you so. Click the screen to close it.
 
-## Run the tests
+### Build the source documentation
+
+The source carries Doxygen comments and the `Doxyfile` is in the project root.
+Install Doxygen, for example with `winget install DimitriVanHeesch.Doxygen`
+(Windows), `sudo apt install doxygen` (Debian) or `brew install doxygen`
+(MacOS), then run it from the project root:
+
+```bash
+doxygen Doxyfile
+```
+
+Open `build/doxygen/index.html` in a browser. A warning, such as an
+undocumented public item, makes the build fail.
+
+## 🧪 Tests
 
 The tests need no display and no network. With the virtual environment active:
 
@@ -108,7 +166,7 @@ ruff format --check .
 mypy
 ```
 
-## Continuous integration
+### Continuous integration
 
 `.github/workflows/ci.yml` runs on every push to `main` and on every pull
 request. It sets up Python 3.13, runs `python -m pip install --upgrade pip` and
@@ -116,47 +174,40 @@ request. It sets up Python 3.13, runs `python -m pip install --upgrade pip` and
 `mypy` and `pytest`. The workflow format is understood by both GitHub Actions
 and Gitea Actions; the host needs a runner for it to execute.
 
-## Build the source documentation
+## 📄 License
 
-The source carries Doxygen comments and the `Doxyfile` is in the project root.
-Install Doxygen, for example with `winget install DimitriVanHeesch.Doxygen`
-(Windows), `sudo apt install doxygen` (Debian) or `brew install doxygen`
-(MacOS), then run it from the project root:
+GNU Affero General Public License v3.0. See [LICENSE][license].
 
-```bash
-doxygen Doxyfile
-```
+## 🔗 Links
 
-Open `build/doxygen/index.html` in a browser. A warning, such as an
-undocumented public item, makes the build fail.
+- [Repository][repository]
+- [Documentation][documentation]
+- [Issue tracker][issues]
 
-## Project layout
+## 📎 Appendix: Project documents
 
-```text
-.
-├── .github/workflows/ci.yml   continuous integration
-├── docs/                      project documents (business case, plan, milestones, reviews)
-├── src/turtle_race/           the game
-│   ├── __init__.py
-│   ├── __main__.py            entry point of python -m turtle_race
-│   ├── bet.py                 asking for the bet and normalising the answer
-│   ├── constants.py           every constant of the game
-│   ├── game.py                setting up the race, running it, starting the game
-│   ├── protocols.py           narrow views of the screen, the turtle and random
-│   ├── race.py                the rules: random distance, finish line, winner
-│   ├── result.py              the messages that tell how the race went
-│   └── starting_line.py       starting positions and the turtles on them
-├── tests/                     pytest tests (fakes of the screen and turtle included)
-├── Doxyfile                   source documentation settings
-├── pyproject.toml             project configuration, dependencies, tool settings
-└── README.md
-```
+The documents a newcomer needs, in reading order.
 
-The names of the lectures are kept where they exist: `screen`, `user_bet`,
-`all_turtles`, `new_turtle` and `is_race_on`, and the `y_positions` of the starting
-line are `starting_y_positions()`. The numbers of the lectures (500 by 400, -230,
-230, 0 to 10) are in `constants.py`.
+| Document | What it tells you |
+| --- | --- |
+| [Business Case][BC-001] | Why the project exists, its scope and success criteria |
+| [Stakeholder Analysis][SA-001] | Who is involved; the stakeholder IDs used for owners and reviewers |
+| [Project Plan][PP-001] | The milestones and their schedule |
+| [Dictionary][DICT-001] | The terms of the documents and the names in the code |
+| [Milestones][milestones] | One document per milestone: Go/No-Go criteria and tasks |
+| [Artifact registry][registry] | Where each artifact type lives, the next version, the PO language and domain |
+| [Traceability matrix][TM-001] | How the artifacts link and when each was last reviewed |
 
-## License
+---
 
-GNU Affero General Public License v3.0. See [LICENSE](LICENSE).
+[repository]: https://git.tirsystem.com/Tirsvad-Udemy-100-days-of-code/019-turtle-race
+[documentation]: https://git.tirsystem.com/Tirsvad-Udemy-100-days-of-code/019-turtle-race/wiki
+[issues]: https://git.tirsystem.com/Tirsvad-Udemy-100-days-of-code/019-turtle-race/issues
+[license]: ./LICENSE
+[BC-001]: ./docs/business-case.md
+[SA-001]: ./docs/stakeholder-analysis.md
+[PP-001]: ./docs/project-plan.md
+[DICT-001]: ./docs/dictionary.md
+[milestones]: ./docs/milestones/
+[registry]: ./docs/artifact-registry.md
+[TM-001]: ./docs/sqa/traceability-matrix.md

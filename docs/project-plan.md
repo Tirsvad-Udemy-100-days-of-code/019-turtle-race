@@ -4,15 +4,16 @@
 | Key | Value |
 | --- | --- |
 | ID | PP-001 |
-| CrossReference | [BC-001], [SA-001], [MIL-001], [MIL-002], [MIL-003] |
+| CrossReference | [BC-001], [SA-001], [MIL-001], [MIL-002], [MIL-003], [MIL-004] |
 | Language | en |
-| Domain | it |
+| Domain | education |
 
 ## Version History
 | Date | Status | Author | Reviewer | Change | Commit |
 | --- | --- | --- | --- | --- | --- |
 | 2026-10-08 | Deprecated | Jens Tirsvad Nielsen | S01 | Open Issues: the course starter item is closed (the zip is ignored, pull request 20) | [d7e8aef] |
-| 2026-10-08 | Accepted | Jens Tirsvad Nielsen | S01 | Open Issues: the dev tools are pinned (pull request 21, RC-010); the indirect dependencies and setuptools stay an open decision | [bb1272a] |
+| 2026-10-08 | Deprecated | Jens Tirsvad Nielsen | S01 | Open Issues: the dev tools are pinned (pull request 21, RC-010); the indirect dependencies and setuptools stay an open decision | [bb1272a] |
+| 2026-11-15 | Accepted | Jens Tirsvad Nielsen | AI as stand-in for S01 | Added the baseline milestone MIL-004, its scope coverage, dependency, risk and Gantt entries; updated the open issues about the README template, the traceability matrix and the diagram check; set the domain to education; reviewed in autonomous mode, not independent | pending |
 
 ---
 
@@ -26,6 +27,8 @@ and reviewed before the next one starts.
 All three milestones were delivered on 2026-10-08, the day the plan started and
 ahead of its dates (see Delivery). This version records what happened and what is
 still open.
+
+A fourth gateway, [MIL-004], was added on 2026-11-15 to bring the finished project to the baseline of the framework; it runs from 2026-11-15 to 2026-11-22.
 
 ## Planning Assumptions
 
@@ -41,6 +44,8 @@ still open.
   that closes the issues of that milestone with one `Closes #N` line each.
 - Nothing is committed, pushed or merged until S01 asks; S01 reviews the working
   tree first.
+- The baseline gateway [MIL-004] starts 2026-11-15 and ends by 2026-11-22, one week (source: [BC-001], Assumptions). The end date of the plan moves from 2026-10-15 to 2026-11-22 because of it; the reason is the agreed minimum quality baseline of the framework.
+- For [MIL-004] S01 has authorised the assistant to commit, push, open the pull request and merge it, and the review is done by an AI stand-in for S01 (source: [BC-001], Constraints; [SA-001], Conflicting Interests and Mitigations).
 
 ## Gateway Schedule
 
@@ -49,6 +54,7 @@ still open.
 | Project foundation | [MIL-001] | 2026-10-08 to 2026-10-09 | 2026-10-09 | S01 | None (see Open Issues) | `pyproject.toml`, `.gitignore`, `constants.py`, README, `Doxyfile`, continuous integration (CI) workflow | [milestone-79] |
 | Screen, bet and starting line | [MIL-002] | 2026-10-10 to 2026-10-11 | 2026-10-11 | S01 | None (see Open Issues) | Window, bet prompt and six turtles on the starting line, with tests | [milestone-80] |
 | The race | [MIL-003] | 2026-10-12 to 2026-10-13 | 2026-10-13 | S01 | None (see Open Issues) | Random race, winner, win/lose message, finished README | [milestone-81] |
+| Framework baseline | [MIL-004] | 2026-11-15 to 2026-11-22 | 2026-11-22 | S01 | None (see Open Issues) | The framework release, the wiki in three languages, the README in the framework template, the licence metadata, the traceability matrix and the review records | [milestone-526] |
 
 The chart shows the plan as agreed on 2026-10-08; the actual delivery is under
 Delivery below.
@@ -63,6 +69,8 @@ Project starts 2026-10-08
 [MIL-002 Go/No-Go] happens 2026-10-11
 [MIL-003 Go/No-Go] happens 2026-10-13
 [Buffer] starts 2026-10-14 and ends 2026-10-15
+[MIL-004 Framework baseline] starts 2026-11-15 and ends 2026-11-22
+[MIL-004 Go/No-Go] happens 2026-11-22
 @endgantt
 ```
 
@@ -91,16 +99,19 @@ Project starts 2026-10-08
 | Constants in `constants.py`; `src/`, `tests/`, `docs/` layout | [MIL-001] | [pull-16] |
 | `pyproject.toml`, Python `.gitignore`, `Doxyfile`, README, continuous integration workflow | [MIL-001], README finished in [MIL-003] | [pull-16]; README finished in [pull-18] |
 | Repository description and topics | Done on 2026-10-08 on the git host; checked again in [MIL-003] | Description and 10 topics set on 2026-10-08; checked for issue #15 |
+| The baseline milestone: framework release, wiki, README template, licence metadata, traceability matrix, review records | The pull request of [MIL-004] |
 
 ## Dependencies
 
 ```
-MIL-001 → MIL-002 → MIL-003
+MIL-001 → MIL-002 → MIL-003 → MIL-004
 ```
 
 A No-Go on a gateway returns it to S01 for rework and moves every later date by
 the same number of days; the two buffer days absorb up to two days of slip
 before the end date of 2026-10-15 moves. No `No-Go` occurred (see Delivery).
+
+[MIL-004] documents and baselines the finished game and changes no code. A No-Go on it leaves the game and the earlier gateways as they are, and S01 decides a new date.
 
 ## Plan Risks
 
@@ -110,20 +121,19 @@ before the end date of 2026-10-15 moves. No `No-Go` occurred (see Delivery).
 | Author and reviewer are the same person (S01) | A review can miss a defect | Use the QC checklists and the pull request as the second look; recorded in [BC-001] | Still true: no independent reviewer was added. Every review record (RC-001 to RC-010) states it |
 | The git host has no Actions runner | The CI workflow is never executed | Run the same commands locally before each pull request; decide later whether a runner is needed | Did not happen: the host has runners and `ci.yml` succeeded on all six runs |
 | Lecture details are only available as the summaries in the request | The game differs from the video | S01 compares the finished game with the video at the [MIL-003] Go/No-Go | Open: the comparison has not been reported (see Open Issues) |
+| A continuous integration (CI) check fails on the pull request of [MIL-004] | The merge is delayed past 2026-11-22 | The failure is fixed on the same branch and the checks run again; after three failed rounds on one cause the work stops and S01 decides (trace: success criterion 8 of [BC-001]) | Open until the merge |
 
 ## Open Issues
 
 Closed since the first version:
 
+- **Framework baseline:** [MIL-004] adds the framework release, the wiki in English, Danish and Malay, the licence metadata and the traceability matrix. The domain of every document is now `education`. The Business Case, Stakeholder Analysis, Project Plan, dictionary and the three milestones were reviewed again against the current checklists (RC-011 to RC-019, autonomous, not independent); the source code is not reviewed again, and RC-005, RC-007, RC-009 and RC-010 stay its reviews.
 - **Sync:** done on 2026-10-08. `sync-project.sh --apply` created the milestones
   79 to 81 and the issues #1 to #15; all issues were closed by the pull requests
   and all three milestones are closed.
 - **"Python greater than 3.13":** read as Python 3.13 or newer
   (`requires-python = ">=3.13"`); merged in [pull-16], and the CI runs Python 3.13.
-- **README template:** the Product Owner's README template is used (merged in
-  [pull-16] to [pull-18]). It differs from `framework/templates/README-template.md`,
-  whose headings `framework/scripts/check-readme.sh` expects; that check is opt-in
-  and stays off.
+- **README template:** since [MIL-004] the README follows `framework/templates/README-template.md`, as `framework/scripts/check-readme.sh` expects, and the opt-in check is enabled. The sections of the Product Owner's earlier template are kept as sections or subsections of it, with their text unchanged; [MIL-001] criterion 7 describes the earlier layout as it was when that milestone was accepted.
 - **Dates:** moot. The start date, phase lengths and the end date 2026-10-15 were
   proposals, and all three gateways were delivered on 2026-10-08.
 - **Product Owner (PO) language:** `en` was accepted in the reviews of every
@@ -148,10 +158,7 @@ Still open:
   constraints file, and the build requirement `setuptools>=77` is a minimum. The
   criterion does not require more; decide whether to pin them (action item of
   RC-010, due 2026-10-15).
-- **Governance and traceability matrix:** `GOV` and `TM` do not exist yet. The
-  review process asks for both (sign-off route and the "Last Reviewed" column), so
-  no `TM` row was added for any of RC-001 to RC-010. Decide whether to create them
-  (due 2026-10-13, action item of RC-008).
+- **Governance and traceability matrix:** `GOV` does not exist yet. The Traceability Matrix `TM-001` exists since [MIL-004] and has a row for every document and for the code reviews RC-005, RC-007, RC-009 and RC-010; the Project Plan is reviewed against `QC-PP-001` in a review record of [MIL-004].
 - **No user story or use case:** the tasks were written and delivered as build
   steps, so they are plain technical tasks. The player's goal (bet on a colour and
   watch the race) is covered by [BC-001] objective 1. If the goal should be
@@ -163,8 +170,8 @@ Still open:
   three merges (runs 306, 309 and 315). It is not part of this repository, so where
   it comes from and what it does are not known here. Confirm whether a GitHub
   mirror exists or is wanted.
-- **Diagram check:** the Gantt chart above was not rendered because no PlantUML
-  server is configured (`PLANTUML_URL`); render it before the review.
+- **Diagram check:** the Gantt chart above is checked with the PlantUML server named in the artifact registry (`framework/scripts/render-diagrams.sh`).
+- **Published wiki:** the wiki is checked on the git host after the merge, because the host copies it only then.
 
 ---
 
@@ -186,3 +193,5 @@ Still open:
 [f753430]: https://git.tirsystem.com/Tirsvad-Udemy-100-days-of-code/019-turtle-race/commit/f753430a7e470ffbe93734e06d689f67428420da
 [d7e8aef]: https://git.tirsystem.com/Tirsvad-Udemy-100-days-of-code/019-turtle-race/commit/d7e8aef7cbbcfd197574c285c10cc5f8ed511510
 [bb1272a]: https://git.tirsystem.com/Tirsvad-Udemy-100-days-of-code/019-turtle-race/commit/bb1272ab4654cbbd7c3b04f94367123af701e983
+[MIL-004]: ./milestones/mil-004-framework-baseline.md
+[milestone-526]: https://git.tirsystem.com/Tirsvad-Udemy-100-days-of-code/019-turtle-race/milestone/526

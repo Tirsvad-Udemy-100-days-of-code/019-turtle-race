@@ -16,13 +16,20 @@ checklist. Create one for **every** artifact instance in the project.
   covered, the reason and the earlier record), the artifact's language and
   domain (its `Language` and `Domain` rows, `n/a` for a technical type) and
   the language reviewer (a stakeholder ID, or `none`).
-- **Checklist Results** — `# | Criterion | Status (Pass/Fail/N-A) |
+- **Checklist Results** — `# | Criterion | Status (Pass/Fail/N-A/Pending) |
   Evidence/Notes`, one row per criterion copied from the QC checklist, in
   the same order.
 - **Language and Domain Results** — only for an artifact of a type written in
   the PO language: the rows of `QC-LANG-001`, same columns and order. `N-A` is
   not allowed for criteria 3, 5 and 9.
-- **Overall Verdict** — Go / Go-with-conditions / No-Go, with rationale.
+- **Risk Exceptions** — only when a blocking finding is accepted for a time:
+  `Finding | Owner | Approver | Expiry | Compensating controls`, every cell
+  filled; see `process/review-checklist-process.md` ("Risk exceptions").
+  Delete the section when there is none.
+- **Overall Verdict** — Go / Go-with-conditions / No-Go, with rationale. A
+  blocking finding (a Mandatory `Fail`, or an open High or Critical security
+  finding) gives `No-Go` unless a Risk Exception covers it; a `Pending`
+  criterion allows `Go-with-conditions` at most.
 - **Action Items** — `Action | Owner | Due`. `Owner` is a stakeholder ID from
   the project's Stakeholder Analysis, never a role name. Every `Fail` and
   every condition gets an item.

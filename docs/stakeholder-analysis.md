@@ -4,14 +4,15 @@
 | Key | Value |
 | --- | --- |
 | ID | SA-001 |
-| CrossReference | [BC-001] |
+| CrossReference | [BC-001], [MIL-004] |
 | Language | en |
-| Domain | it |
+| Domain | education |
 
 ## Version History
 | Date | Status | Author | Reviewer | Change | Commit |
 | --- | --- | --- | --- | --- | --- |
-| 2026-10-08 | Accepted | Jens Tirsvad Nielsen | S01 | Initial version | [3509634] |
+| 2026-10-08 | Deprecated | Jens Tirsvad Nielsen | S01 | Initial version | [3509634] |
+| 2026-11-15 | Accepted | Jens Tirsvad Nielsen | AI as stand-in for S01 | Added concern IDs CN-001 to CN-008 (QC-SA-001 criterion 9), the baseline concern, the baseline milestone in the communication table, a conflict about the stand-in reviewer and the traceability; set the domain to education; reviewed in autonomous mode, not independent | pending |
 
 ---
 
@@ -55,15 +56,16 @@ here and are open for confirmation by the reviewer.
 
 FURPS+ stands for Functionality, Usability, Reliability, Performance, Supportability and the added constraints (design, implementation, interface, physical).
 
-| ID | Concern | FURPS+ attribute |
-| --- | --- | --- |
-| S01 | The game behaves as the two lectures describe: bet, six turtles, random race, winner compared with the bet | Functionality |
-| S01 | Behaviour is proven by tests that run without a display | Reliability |
-| S01 | Every step is a branch and a pull request, reviewed before the next | Supportability |
-| S02 | The code is readable and keeps the assignment's names (`screen`, `user_bet`, `is_race_on`, `all_turtles`, `colors`, `y_positions`) | Usability |
-| S02 | The README tells how to create the `.venv`, run the game and run the tests on their operating system | Usability |
-| S03 | The repository page says what the project is, with description, topics and README | Usability |
-| S03 | Nothing must be installed to run the game apart from Python itself | Implementation (constraint) |
+| Concern ID | Stakeholder | Concern | FURPS+ attribute |
+| --- | --- | --- | --- |
+| CN-001 | S01 | The game behaves as the two lectures describe: bet, six turtles, random race, winner compared with the bet | Functionality |
+| CN-002 | S01 | Behaviour is proven by tests that run without a display | Reliability |
+| CN-003 | S01 | Every step is a branch and a pull request, reviewed before the next | Supportability |
+| CN-004 | S02 | The code is readable and keeps the assignment's names (`screen`, `user_bet`, `is_race_on`, `all_turtles`, `colors`, `y_positions`) | Usability |
+| CN-005 | S02 | The README tells how to create the `.venv`, run the game and run the tests on their operating system | Usability |
+| CN-006 | S03 | The repository page says what the project is, with description, topics and README | Usability |
+| CN-007 | S03 | Nothing must be installed to run the game apart from Python itself | Implementation (constraint) |
+| CN-008 | S01 | The project follows the common baseline of the framework, with a wiki in English, Danish and Malay | Supportability |
 
 ## Communication Requirements
 
@@ -72,6 +74,8 @@ FURPS+ stands for Functionality, Usability, Reliability, Performance, Supportabi
 | S01 | Pull request review in the git host | Once per milestone | Pull request with `Closes #N` lines and the review record | Every milestone ([PP-001]) |
 | S02 | README in the repository | Once, updated when the game changes | Set-up, run and test instructions per operating system | [MIL-001], updated in [MIL-003] |
 | S03 | Repository description, topics and README | Once, updated when the game changes | Description, topics and README overview | [MIL-001], checked in [MIL-003] |
+| S01 | Pull request on the git host and end-of-run summary in chat | Once, for the baseline milestone | Documents, wiki and review records to read, and the stand-in decisions | [MIL-004] |
+| S02, S03 | Wiki in English, Danish and Malay | Once, updated on change | Wiki pages | [MIL-004] |
 
 ## Conflicting Interests and Mitigations
 
@@ -80,6 +84,7 @@ FURPS+ stands for Functionality, Usability, Reliability, Performance, Supportabi
 | S02 wants plain code in the style of the lecture; S01 wants constants, tests, Doxygen comments and packaging, which add structure | S01, S02 | Keep the lecture's identifiers and flow in the game loop; put the extra structure in separate modules (`constants.py`, pure functions) so the main flow stays readable |
 | S03 wants nothing to install; S01 needs pytest and Doxygen | S01, S03 | The project has no runtime dependencies; pytest is an optional `dev` extra and Doxygen is a documentation tool that the README lists as optional |
 | S01 is author and reviewer, so a review is not independent | S01 | Use the Quality Criteria (QC) checklists as the objective measure, record every review as an `RC-*`, and treat the pull request as the second look; recorded as a plan risk in [PP-001] |
+| The documents of the baseline milestone are accepted by an AI stand-in for S01, so that review is not independent either | S01 | S01 authorised the stand-in for the baseline milestone only; every review record says `Mode: autonomous, not independent`, and the end-of-run summary lists each stand-in decision so that S01 can challenge it |
 
 ## Traceability Analysis
 
@@ -87,13 +92,14 @@ FURPS+ stands for Functionality, Usability, Reliability, Performance, Supportabi
 
 | Stakeholder | Concern | Business Case objective |
 | --- | --- | --- |
-| S01 | Game behaves as the lectures describe | [BC-001] objective 1 |
-| S01 | Tests run without a display | [BC-001] objective 3 |
-| S01 | Every step is a branch and a pull request | [BC-001] objective 5 |
-| S02 | Readable code with the assignment's names | [BC-001] objective 1 |
-| S02 | README with run and test instructions | [BC-001] objectives 2 and 4 |
-| S03 | Description, topics and README on the repository page | [BC-001] objective 6 |
-| S03 | No runtime dependencies | [BC-001] objective 2 |
+| S01 | Game behaves as the lectures describe (CN-001) | [BC-001] objective 1 |
+| S01 | Tests run without a display (CN-002) | [BC-001] objective 3 |
+| S01 | Every step is a branch and a pull request (CN-003) | [BC-001] objective 5 |
+| S02 | Readable code with the assignment's names (CN-004) | [BC-001] objective 1 |
+| S02 | README with run and test instructions (CN-005) | [BC-001] objectives 2 and 4 |
+| S03 | Description, topics and README on the repository page (CN-006) | [BC-001] objective 6 |
+| S03 | No runtime dependencies (CN-007) | [BC-001] objective 2 |
+| S01 | The project follows the common baseline of the framework (CN-008) | [BC-001] objective 7 |
 
 ## Sign-Off
 
@@ -108,3 +114,4 @@ FURPS+ stands for Functionality, Usability, Reliability, Performance, Supportabi
 [MIL-001]: ./milestones/mil-001-project-foundation.md
 [MIL-003]: ./milestones/mil-003-the-race.md
 [3509634]: https://git.tirsystem.com/Tirsvad-Udemy-100-days-of-code/019-turtle-race/commit/3509634d5a507fdb494ab5b036df23011d0c73eb
+[MIL-004]: ./milestones/mil-004-framework-baseline.md

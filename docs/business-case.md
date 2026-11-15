@@ -4,14 +4,15 @@
 | Key | Value |
 | --- | --- |
 | ID | BC-001 |
-| CrossReference | [SA-001] |
+| CrossReference | [SA-001], [PP-001], [MIL-004] |
 | Language | en |
-| Domain | it |
+| Domain | education |
 
 ## Version History
 | Date | Status | Author | Reviewer | Change | Commit |
 | --- | --- | --- | --- | --- | --- |
-| 2026-10-08 | Accepted | Jens Tirsvad Nielsen | S01 | Initial version | [3509634] |
+| 2026-10-08 | Deprecated | Jens Tirsvad Nielsen | S01 | Initial version | [3509634] |
+| 2026-11-15 | Accepted | Jens Tirsvad Nielsen | AI as stand-in for S01 | Added objective 7, success criterion 8, a scope item, a constraint exception, an assumption and a risk for the baseline milestone MIL-004; set the domain to education; reviewed in autonomous mode, not independent | pending |
 
 ---
 
@@ -25,7 +26,7 @@ turns them into a small, finished repository: a game that follows the lectures,
 tests that run without a display, source documentation, and a README that lets
 another course participant create a virtual environment and run everything. It
 has no runtime dependencies and is planned in three milestones, each delivered
-by one branch and one pull request.
+by one branch and one pull request; a fourth milestone later brought it to the baseline of the framework.
 
 ## Methodological and Standards Foundation
 
@@ -69,6 +70,7 @@ the course.
 | 4 | Document the project: Doxygen comments in the source with a `Doxyfile`, and a README with set-up instructions for Windows PowerShell, Linux Debian and macOS |
 | 5 | Keep every step traceable: one branch and one pull request per milestone, each pull request closing the issues it completes |
 | 6 | Publish the repository with a description and topics |
+| 7 | Bring the finished project to the common baseline of the framework: the adopted framework release, a wiki in English, Danish and Malay, the README in the framework template, complete licence metadata, a traceability matrix and review records ([MIL-004]) |
 
 ## Scope
 
@@ -81,6 +83,7 @@ the course.
 - `pyproject.toml`, Python `.gitignore`, `Doxyfile`, `README.md` following the
   Product Owner's template, a continuous integration (CI) workflow.
 - Repository description and topics on the git host.
+- The baseline milestone [MIL-004]: framework release, wiki in English, Danish and Malay, README in the framework template, licence metadata, traceability matrix and review records. It changes no behaviour of the game.
 
 ### Out of Scope
 
@@ -92,6 +95,7 @@ the course.
 - Runtime dependencies of any kind.
 - Using or testing the tokens in `.env`; the file is for personal use only and
   is never imported by the project.
+- Any change to `src/` or `tests/` in the baseline milestone.
 
 ## Expected Benefits
 
@@ -124,8 +128,9 @@ the framework's rule that planning, review and code stay in step.
 | 3 | The set-up steps work | A fresh clone reaches a green `pytest` by following the README alone, on Windows PowerShell (by S01) and on Linux (by CI) | One run per operating system, recorded in the pull request |
 | 4 | Source documentation builds | `doxygen Doxyfile` ends with 0 warnings | Doxygen output |
 | 5 | No runtime dependencies | 0 entries in `[project].dependencies` | `pyproject.toml` |
-| 6 | Steps are traceable | 3 of 3 milestones merged by pull request, each description with one `Closes #N` line per completed issue | Pull request list and issue states |
+| 6 | Steps are traceable | Every milestone merged by pull request (3 of 3 at the start, 4 of 4 with [MIL-004]), each description with one `Closes #N` line per completed issue | Pull request list and issue states |
 | 7 | The repository page is complete | Non-empty description and at least 5 topics | Git host (met on 2026-10-08: description set, 10 topics) |
+| 8 | The baseline milestone is done (objective 7) | Wiki pages in 3 languages, `framework/scripts/check-readme.sh` exits with code 0, 100 % of the continuous integration (CI) checks of the pull request of [MIL-004] pass | Files in `docs/wiki/`, the script exit code and the pull request status on the git host |
 
 ## Risks
 
@@ -138,6 +143,7 @@ the framework's rule that planning, review and code stay in step.
 | Author and reviewer are the same person (S01) | A defect can pass review unnoticed | Review against the QC checklists, record each review as an `RC-*`, and let the pull request be the second look |
 | The lecture's names conflict with PEP 8 or testability | Code is either unreadable to S02 or not testable | Keep the lecture's identifiers (they are already `snake_case`) and move only the rules into functions |
 | Tokens in `.env` leak into the repository | Credentials exposed | `.env` is in `.gitignore`, is never imported, and is not part of any task |
+| The documents of the baseline milestone [MIL-004] are reviewed by an AI stand-in for S01 | Medium: a defect is missed because the review is not independent | Every review record of the baseline says `Mode: autonomous, not independent`, and the end-of-run summary lists it for challenge |
 
 ## Assumptions
 
@@ -148,6 +154,7 @@ the framework's rule that planning, review and code stay in step.
   are used for tracking.
 - The starter file in `turtle-race-start.zip` is the only code provided by the
   course; the lecture text is the only specification of the game.
+- The baseline milestone [MIL-004] is finished within one week of its own start, 2026-11-15, by 2026-11-22. For that milestone only, an AI stand-in for S01 reviews and accepts the changed documents.
 
 ## Constraints
 
@@ -157,9 +164,9 @@ the framework's rule that planning, review and code stay in step.
   and a `Doxyfile`.
 - Folder structure `src/`, `tests/`, `docs/`.
 - No runtime dependencies unless needed.
-- Effort budget of about one week; the plan ends on 2026-10-15 (proposed, see [PP-001]).
+- Effort budget of about one week; the plan ends on 2026-10-15 (proposed, see [PP-001]). The exception is the baseline milestone [MIL-004], which ends by 2026-11-22.
 - Nothing is committed, pushed or merged without the Product Owner's request;
-  changes are reviewed in the working tree first.
+  changes are reviewed in the working tree first. The exception is the baseline milestone: there S01 has authorised the assistant to commit, push, open the pull request and merge it in autonomous mode.
 - The plan gate holds: no file under `src/` or `tests/` before an accepted,
   reviewed milestone that lists the task.
 
@@ -178,7 +185,7 @@ with one participant, so money does not measure either side.
 
 | Stakeholder ID (SA) | Interest in this project |
 | --- | --- |
-| S01 | Owns the scope, writes the code and reviews every artifact; wants objectives 1 to 6 |
+| S01 | Owns the scope, writes the code and reviews every artifact; wants objectives 1 to 7 |
 | S02 | Needs readable, runnable code with the assignment's names and README instructions (objectives 1, 2 and 4) |
 | S03 | Needs a clear repository page and nothing to install (objectives 2, 4 and 6) |
 
@@ -194,3 +201,4 @@ repository.
 [PP-001]: ./project-plan.md
 [MIL-003]: ./milestones/mil-003-the-race.md
 [3509634]: https://git.tirsystem.com/Tirsvad-Udemy-100-days-of-code/019-turtle-race/commit/3509634d5a507fdb494ab5b036df23011d0c73eb
+[MIL-004]: ./milestones/mil-004-framework-baseline.md

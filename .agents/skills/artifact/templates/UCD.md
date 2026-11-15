@@ -39,8 +39,18 @@ A1 --> UC1
 
 ## Use Case Table
 
-| Use Case | Actor(s) | Goal |
+| Use Case | Actor(s) | Goal | Source story | Priority (MoSCoW) | Reason |
+| --- | --- | --- | --- | --- | --- |
+
+## Role Matrix
+
+Only when there is more than one primary actor. A suggestion for the Product
+Owner to approve, not a decision; it says which use cases a role may perform,
+not which data it may see.
+
+| Use Case | <role 1> | <role 2> |
 | --- | --- | --- |
+| <use case> | performs | - |
 
 ## Relationships
 

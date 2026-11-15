@@ -6,13 +6,14 @@
 | ID | MIL-002 |
 | CrossReference | [BC-001] |
 | Language | en |
-| Domain | it |
+| Domain | education |
 
 ## Version History
 | Date | Status | Author | Reviewer | Change | Commit |
 | --- | --- | --- | --- | --- | --- |
 | 2026-10-08 | Deprecated | Jens Tirsvad Nielsen | S01 | Initial version | [3509634] |
-| 2026-10-08 | Accepted | Jens Tirsvad Nielsen | S01 | Reworded for the review: `game.py` layout, "prompt" for "dialog", new Go/No-Go row 7 (importing opens no window) | [15a8fcf] |
+| 2026-10-08 | Deprecated | Jens Tirsvad Nielsen | S01 | Reworded for the review: `game.py` layout, "prompt" for "dialog", new Go/No-Go row 7 (importing opens no window) | [15a8fcf] |
+| 2026-11-15 | Accepted | Jens Tirsvad Nielsen | AI as stand-in for S01 | Set the domain to education (metadata only; content unchanged); reviewed in autonomous mode, not independent | pending |
 
 ---
 

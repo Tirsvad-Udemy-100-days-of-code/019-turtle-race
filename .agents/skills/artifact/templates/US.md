@@ -27,9 +27,9 @@
 
 - Given <context>, when <action>, then <observable outcome>.
 
-| Traces to | Size | INVEST exceptions |
-| --- | --- | --- |
-| [UC-<n>] or [MIL-<n>] | fits one iteration | none |
+| Traces to | Size | INVEST exceptions | Priority (MoSCoW) | Reason |
+| --- | --- | --- | --- | --- |
+| [UC-<n>] or [MIL-<n>] | fits one iteration | none | Must / Should / Could / Won't now | <value, risk or dependency> |
 
 ## INVEST Check
 

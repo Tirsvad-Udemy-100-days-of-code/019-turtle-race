@@ -1,6 +1,6 @@
 ---
 name: artifact
-description: Create, edit or review any project document artifact — Business Case, Stakeholder Analysis, KPI, Business Model Canvas, BPMN, milestones/gateways, use case diagram, user stories, use cases, domain model, SSD, operation contracts, sequence diagrams, DCD, ERD, ADRs, SQA review records, traceability matrix, governance, QC checklists. Scaffolds the file with the correct ID, CrossReference and links, then gives the required sections for that type.
+description: Create, edit or review any project document artifact — Business Case, Stakeholder Analysis, KPI, Business Model Canvas, BPMN, milestones/gateways, use case diagram, user stories, use cases, domain model, SSD, operation contracts, sequence diagrams, DCD, ERD, test plans, architecture descriptions, ADRs, SQA review records, traceability matrix, governance, QC checklists. Scaffolds the file with the correct ID, CrossReference and links, then gives the required sections for that type.
 ---
 
 # Artifact
@@ -77,7 +77,7 @@ The table keeps only the **two latest** changes; git holds the rest. Columns:
 
 ## Reviewing an artifact
 
-1. Take the QC checklist named in the catalog (`framework/qc/qc-*.md`).
+1. Take the QC checklist named in the catalog (`framework/qc/*/qc-*.md`).
 2. Create the review record: `new-artifact.sh RC …`, following
    `references/RC.md`.
 3. Add or update the instance's row in the Traceability Matrix.
@@ -91,8 +91,9 @@ The table keeps only the **two latest** changes; git holds the rest. Columns:
 - **People:** use exact stakeholder IDs from the project's Stakeholder
   Analysis (`S01`) for owners, reviewers and RACI. Never invent role names.
 - **Diagrams** are PlantUML blocks; check them with
-  `bash framework/scripts/render-diagrams.sh --server <url> <file>` (or set
-  `PLANTUML_URL`) before review.
+  `bash framework/scripts/render-diagrams.sh <file>` before review. The server is
+  the `PlantUML server` setting of the project registry (`docs/artifact-registry.md`),
+  overridden by `PLANTUML_URL` or `--server <url>`.
 - **QC checklists** are framework files: every criterion is tagged with an
   ISO/IEC 25010:2023 characteristic, and they never mention real instances.
 - **IDs:** `<SHORT>-<version>`, 3 digits (`BC-001`); `ADR` uses 4 digits;
@@ -109,14 +110,14 @@ The table keeps only the **two latest** changes; git holds the rest. Columns:
   language can carry a different professional vocabulary. `new-artifact.sh`
   fills both from the registry's `PO language` and `PO domain` settings and
   leaves a placeholder (with a warning) when a setting is missing. Technical
-  types (OC, SD, DCD, ERD, ADR, TM, RC, QC, source code) have no such rows:
+  types (OC, SD, DCD, ERD, TP, AD, ADR, TM, RC, QC, source code) have no such rows:
   they are always professional IT English. To list every document's language
   and domain, see `check-languages.sh --list`.
 - **One file per artifact:** each type the registry marks "Written in the PO
   language" exists once, in that language, under its normal name
   (`business-case.md`). There is no translated twin (`business-case.da.md`)
   and no authoritative English source; two files drift apart. Use the PO terms
-  from the dictionary (`DICT`). Types marked "No" (OC, SD, DCD, ERD, ADR, TM,
+  from the dictionary (`DICT`). Types marked "No" (OC, SD, DCD, ERD, TP, AD, ADR, TM,
   RC, QC, source code) stay in professional IT English.
 - **Structural vocabulary stays English:** Metadata keys, section headings,
   IDs and statuses are the same in every language, because the scripts read

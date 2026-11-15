@@ -64,6 +64,6 @@ Deviations and decisions, recorded because no Design Class Diagram exists to hol
 ---
 
 [MIL-003]: ../../milestones/mil-003-the-race.md
-[QC-PY-001]: ../../../framework/qc/qc-programming-python.md
+[QC-PY-001]: ../../../framework/qc/code/qc-programming-python.md
 [BC-001]: ../../business-case.md
 [38d31c8]: https://git.tirsystem.com/Tirsvad-Udemy-100-days-of-code/019-turtle-race/commit/38d31c8babac85e5df42e1e1b92f17dc4b0f57d8

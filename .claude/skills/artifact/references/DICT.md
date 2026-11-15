@@ -13,12 +13,13 @@ Cite in `CrossReference` only if the instance exists (`new-artifact.sh` checks t
    what the dictionary covers.
 2. **Dictionary** — one row per term:
    `PO term | Language | IT term | Definition | Used as PO term in | Used as IT term in`.
-   The definition is written in the PO language. "Used as PO term in" and
+   Rows are in ascending order of the PO term (case-insensitive, by the
+   alphabet of the PO language). The definition is written in the PO language. "Used as PO term in" and
    "Used as IT term in" list artifact types (for example `DM` and `OC, SD,
    DCD, ERD`).
 3. **Rules** — the register split (PO term in the Domain Model, use cases and
    user stories; IT term in the Operation Contract, Sequence Diagram, Design
-   Class Diagram and ERD) and one IT term per PO term.
+   Class Diagram and ERD) and one IT term per PO term, and the ascending order of the rows.
 
 One dictionary has one domain: the PO terms are the domain's own words (for
 example `medical`), the IT terms are professional IT. A project whose PO terms

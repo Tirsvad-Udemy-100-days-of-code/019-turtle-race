@@ -32,6 +32,8 @@ dev = [
 
 [project.urls]
 Repository = "https://git.tirsystem.com/Tirsvad-Udemy-100-days-of-code/019-turtle-race"
+Documentation = "https://git.tirsystem.com/Tirsvad-Udemy-100-days-of-code/019-turtle-race/wiki"
+"Issue tracker" = "https://git.tirsystem.com/Tirsvad-Udemy-100-days-of-code/019-turtle-race/issues"
 
 [tool.setuptools.packages.find]
 where = ["src"]

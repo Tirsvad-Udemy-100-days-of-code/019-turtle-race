@@ -61,8 +61,8 @@ Go — all Mandatory criteria pass; the one Fail is an Optional criterion and ha
 ---
 
 [DICT-001]: ../../dictionary.md
-[QC-DICT-001]: ../../../framework/qc/qc-dictionary.md
-[QC-LANG-001]: ../../../framework/qc/qc-language-domain.md
+[QC-DICT-001]: ../../../framework/qc/artifacts/qc-dictionary.md
+[QC-LANG-001]: ../../../framework/qc/artifacts/qc-language-domain.md
 [BC-001]: ../../business-case.md
 [PP-001]: ../../project-plan.md
 [3509634]: https://git.tirsystem.com/Tirsvad-Udemy-100-days-of-code/019-turtle-race/commit/3509634d5a507fdb494ab5b036df23011d0c73eb
